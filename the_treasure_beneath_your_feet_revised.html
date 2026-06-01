@@ -1,0 +1,333 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+  .skit-wrap{font-family:'Lora',Georgia,serif;color:var(--color-text-primary);max-width:680px;margin:0 auto;padding:2rem 1.5rem 3rem}
+  .skit-title{font-family:'Spectral',Georgia,serif;font-size:22px;font-weight:600;font-style:italic;text-align:center;margin:0 0 0.25rem}
+  .skit-subtitle{font-size:13px;color:var(--color-text-secondary);text-align:center;margin:0 0 2rem;letter-spacing:0.08em;text-transform:uppercase;font-family:'Lora',serif}
+  .scene-header{display:flex;align-items:center;gap:10px;margin:2.5rem 0 1rem}
+  .scene-label{font-family:'Spectral',serif;font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-text-secondary);white-space:nowrap}
+  .scene-rule{flex:1;height:0.5px;background:var(--color-border-tertiary)}
+  .scene-title{font-family:'Spectral',serif;font-size:15px;font-weight:600;font-style:italic;color:var(--color-text-secondary);margin:0 0 1rem}
+  .stage-dir{font-family:'Lora',serif;font-style:italic;font-size:13.5px;color:var(--color-text-secondary);margin:0.5rem 0 0.75rem 0;padding-left:1rem;border-left:2px solid var(--color-border-tertiary)}
+  .line{display:grid;grid-template-columns:110px 1fr;gap:0.5rem 1rem;margin:0.6rem 0;align-items:baseline}
+  .speaker{font-family:'Spectral',serif;font-weight:600;font-size:13.5px;text-align:right;color:var(--color-text-primary);padding-top:1px}
+  .speech{font-family:'Lora',serif;font-size:15px;line-height:1.65;color:var(--color-text-primary)}
+  .speech em{font-style:italic;color:var(--color-text-secondary);font-size:13.5px}
+  .alamu-line .speaker{color:#0F6E56}
+  .prophecy-box{border:0.5px solid var(--color-border-secondary);border-radius:var(--border-radius-lg);padding:1.25rem 1.5rem;margin:1.25rem 0;background:var(--color-background-secondary)}
+  .prophecy-text{font-family:'Spectral',serif;font-style:italic;font-size:16px;line-height:1.7;color:var(--color-text-primary);text-align:center;margin:0}
+  .tablet-label{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-text-secondary);text-align:center;margin-bottom:6px;font-family:'Spectral',serif}
+  .aside-box{border-left:2px solid #9FE1CB;padding:0.5rem 1rem;margin:1rem 0 1rem 1.5rem}
+  .aside-label{font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#1D9E75;font-weight:600;margin-bottom:4px;font-family:'Spectral',serif}
+  .aside-text{font-family:'Lora',serif;font-style:italic;font-size:13.5px;color:var(--color-text-secondary);margin:0}
+  .end-rule{border:none;border-top:0.5px solid var(--color-border-tertiary);margin:2.5rem auto 1.5rem;width:40%}
+  .epilogue{font-family:'Spectral',serif;font-style:italic;font-size:15px;line-height:1.8;color:var(--color-text-secondary);text-align:center}
+  .cast-block{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:1rem 1.25rem;margin-bottom:2rem;display:grid;grid-template-columns:1fr 1fr;gap:6px 2rem}
+  .cast-entry{font-size:13.5px;color:var(--color-text-secondary)}
+  .cast-name{font-family:'Spectral',serif;font-weight:600;font-size:13.5px;color:var(--color-text-primary)}
+  .outro-box{border:0.5px solid var(--color-border-secondary);border-radius:var(--border-radius-lg);padding:1.5rem 1.75rem;margin:2rem 0 0;background:var(--color-background-secondary)}
+  .outro-label{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-text-secondary);font-family:'Spectral',serif;margin-bottom:0.75rem}
+  .outro-text{font-family:'Spectral',serif;font-style:italic;font-size:14.5px;line-height:1.85;color:var(--color-text-primary);margin:0 0 0.75rem}
+  .outro-text:last-child{margin-bottom:0}
+</style>
+
+<div class="skit-wrap">
+  <h2 class="sr-only">Skit: The Treasure Beneath Your Feet — revised with stone tablet and updated cast</h2>
+
+  <p class="skit-title">The Treasure Beneath Your Feet</p>
+  <p class="skit-subtitle">A Folktale in Five Scenes</p>
+
+  <div class="cast-block">
+    <div><span class="cast-name">Murugan</span> <span class="cast-entry">— a merchant, always wanting more</span></div>
+    <div><span class="cast-name">Meera</span> <span class="cast-entry">— a widow with a sharp tongue</span></div>
+    <div><span class="cast-name">Kanni</span> <span class="cast-entry">— a young potter who dreams of gold</span></div>
+    <div><span class="cast-name">Selvi</span> <span class="cast-entry">— a weaver who trusts numbers</span></div>
+    <div><span class="cast-name">Alamu</span> <span class="cast-entry">— an old woman whose advice is free</span></div>
+    <div><span class="cast-entry" style="grid-column:1/-1;font-style:italic">Four women, one man, and a village full of holes.</span></div>
+  </div>
+
+  <div class="scene-header"><span class="scene-label">Scene One</span><div class="scene-rule"></div></div>
+  <p class="scene-title">The Tablet</p>
+
+  <p class="stage-dir">A dry village square. Cracked earth. A hot wind. The five villagers stand about, doing very little. Then Kanni enters from the edge of the field, breathless, cradling something heavy.</p>
+
+  <div class="line">
+    <span class="speaker">Kanni</span>
+    <span class="speech"><em>(dropping it on the ground with a thud)</em> I found this. Half-buried, near the old banyan. Nobody put it there. It was just — there.</span>
+  </div>
+
+  <p class="stage-dir">They gather around it. A stone tablet, cracked down one side, carved with letters so old they are half-worn. Selvi kneels and reads aloud, slowly.</p>
+
+  <div class="line">
+    <span class="speaker">Selvi</span>
+    <span class="speech"><em>(tracing the letters)</em> "Thou who seekest fortune in the depths below — beware. For the gift bestowed upon thee since birth… shall be the last thing thy eyes behold."</span>
+  </div>
+
+  <p class="stage-dir">Silence. The wind moves. Nobody breathes.</p>
+
+  <div class="prophecy-box">
+    <p class="tablet-label">As written on the stone</p>
+    <p class="prophecy-text">"Thou who seekest fortune in the depths below — beware;<br>for the gift bestowed upon thee since birth<br>shall be the last thing thy eyes behold."</p>
+  </div>
+
+  <div class="line">
+    <span class="speaker">Murugan</span>
+    <span class="speech"><em>(already calculating)</em> The depths below. That means underground. That means gold.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Kanni</span>
+    <span class="speech">Or silver. The tablet looks very old. Old tablets mean old gold.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Meera</span>
+    <span class="speech">It says beware. Did nobody else read that part?</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Murugan</span>
+    <span class="speech">That's decorative. Whoever carved it wanted it to sound important.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Selvi</span>
+    <span class="speech"><em>(already measuring the field with her eye)</em> We should divide the land into a grid. Systematic. Start at the eastern edge.</span>
+  </div>
+  <div class="line alamu-line">
+    <span class="speaker">Alamu</span>
+    <span class="speech"><em>(quietly, to herself)</em> "The gift bestowed upon thee since birth." Hmm.</span>
+  </div>
+
+  <p class="stage-dir">Nobody hears her. They are already arguing about where to dig first. The tablet sits in the dust, unmoved, the same as it has always been.</p>
+
+  <div class="scene-header"><span class="scene-label">Scene Two</span><div class="scene-rule"></div></div>
+  <p class="scene-title">The Business of Prophecy</p>
+
+  <p class="stage-dir">Days later. Murugan has set up a stall. A large sign reads: SHOVELS — PROPHECY CERTIFIED. Selvi approaches with a hand-drawn grid map.</p>
+
+  <div class="line">
+    <span class="speaker">Murugan</span>
+    <span class="speech">A shovel for you? Finest grade. The treasure won't dig itself.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Selvi</span>
+    <span class="speech">How much?</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Murugan</span>
+    <span class="speech">Ten times the usual price.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Selvi</span>
+    <span class="speech">That's robbery.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Murugan</span>
+    <span class="speech">It's prophecy pricing. Completely different.</span>
+  </div>
+
+  <p class="stage-dir">Selvi buys the shovel. Kanni enters, crouching, marking the ground at noon. Meera peers at Kanni from behind a post.</p>
+
+  <div class="line">
+    <span class="speaker">Kanni</span>
+    <span class="speech"><em>(studying shadows)</em> The shadow falls here at noon. That's the spot. That's definitely the spot.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Meera</span>
+    <span class="speech"><em>(whispering, aside)</em> She's marked a spot. She knows something.</span>
+  </div>
+
+  <p class="stage-dir">Alamu passes through, carrying water to her garden. She steps around a freshly dug hole.</p>
+
+  <div class="line alamu-line">
+    <span class="speaker">Alamu</span>
+    <span class="speech"><em>(to Murugan)</em> You are selling shovels to people to dig up the ground they eat from.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Murugan</span>
+    <span class="speech">I am providing economic opportunity during a time of divine promise.</span>
+  </div>
+  <div class="line alamu-line">
+    <span class="speaker">Alamu</span>
+    <span class="speech">…Right.</span>
+  </div>
+
+  <p class="stage-dir">She walks on. Nobody watches her go.</p>
+
+  <div class="aside-box">
+    <p class="aside-label">Stage note</p>
+    <p class="aside-text">At the back of the stage, Alamu quietly fills a hole left by someone else, tamping the earth down, planting something small. This happens in every scene. Nobody ever comments on it.</p>
+  </div>
+
+  <div class="scene-header"><span class="scene-label">Scene Three</span><div class="scene-rule"></div></div>
+  <p class="scene-title">The Believers</p>
+
+  <p class="stage-dir">Months later. The village looks ravaged. Holes everywhere. Selvi's maps are covered in red marks — all wrong. Kanni flexes her injured hands. They gather to share their failure.</p>
+
+  <div class="line">
+    <span class="speaker">Selvi</span>
+    <span class="speech">Nothing. I've dug thirty-seven holes in a perfect grid. Statistically, one of them should have worked.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Kanni</span>
+    <span class="speech">We simply haven't dug deep enough.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Selvi</span>
+    <span class="speech">That's what you said after hole twenty-two.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Kanni</span>
+    <span class="speech">Because it's still true.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Meera</span>
+    <span class="speech"><em>(glaring at everyone)</em> Someone has already found it. One of you. Possibly all of you. Acting innocent with your empty hands.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Selvi</span>
+    <span class="speech">Meera. I have blisters. I have nothing.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Meera</span>
+    <span class="speech">That's exactly what someone with treasure would say.</span>
+  </div>
+
+  <p class="stage-dir">Murugan counts coins. He is the only one who looks comfortable.</p>
+
+  <div class="line">
+    <span class="speaker">Murugan</span>
+    <span class="speech">Good news — I've restocked the premium shovels. Reinforced handle. Ideal for "deeper" digging.</span>
+  </div>
+
+  <p class="stage-dir">They all turn toward him. He smiles.</p>
+
+  <div class="prophecy-box">
+    <p class="prophecy-text">"The prophecy is true. We simply haven't dug deep enough."</p>
+  </div>
+
+  <div class="scene-header"><span class="scene-label">Scene Four</span><div class="scene-rule"></div></div>
+  <p class="scene-title">The Reckoning</p>
+
+  <p class="stage-dir">Years later. A drought. The four gather, desperate, their ruined fields behind them. Then, slowly, they notice: behind Alamu's small house, something is green.</p>
+
+  <div class="line">
+    <span class="speaker">Selvi</span>
+    <span class="speech">…Her garden is alive.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Meera</span>
+    <span class="speech"><em>(instantly)</em> She found it. She found the treasure and didn't tell us.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Kanni</span>
+    <span class="speech">Alamu. How? Everything else is dead.</span>
+  </div>
+
+  <p class="stage-dir">Alamu comes to her doorway. She looks at them all for a long moment.</p>
+
+  <div class="line alamu-line">
+    <span class="speaker">Alamu</span>
+    <span class="speech">Every time you dug a hole and found nothing — I came and filled it. The earth you broke open, I closed. And when I closed it, it held water below. Every hole you dug in frustration, I turned into a vessel.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Murugan</span>
+    <span class="speech"><em>(stunned)</em> You stored the rainwater.</span>
+  </div>
+  <div class="line alamu-line">
+    <span class="speaker">Alamu</span>
+    <span class="speech">You spent years digging. I spent years filling.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Selvi</span>
+    <span class="speech"><em>(a long silence)</em> …The treasure was the land.</span>
+  </div>
+  <div class="line alamu-line">
+    <span class="speaker">Alamu</span>
+    <span class="speech">It always was.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Meera</span>
+    <span class="speech"><em>(quietly)</em> The tablet said — the gift bestowed since birth would be the last thing our eyes would behold.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Kanni</span>
+    <span class="speech">We were born on this land.</span>
+  </div>
+
+  <p class="stage-dir">The stone tablet sits at the edge of the stage, exactly where Kanni left it. Still cracked. Still worn. It has not moved once.</p>
+
+  <div class="scene-header"><span class="scene-label">Scene Five</span><div class="scene-rule"></div></div>
+  <p class="scene-title">The Lesson</p>
+
+  <p class="stage-dir">The four stand looking at what remains: craters where fields once were.</p>
+
+  <div class="line">
+    <span class="speaker">Murugan</span>
+    <span class="speech">Nobody wants shovels anymore. I have nothing to sell.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Selvi</span>
+    <span class="speech">I built thirty-seven maps of the wrong thing.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Kanni</span>
+    <span class="speech"><em>(looking at her hands)</em> I can barely hold clay anymore.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Meera</span>
+    <span class="speech">No one will speak to me. I accused all of them.</span>
+  </div>
+
+  <p class="stage-dir">Alamu sits among her green things. One by one, the four come and sit near her, not quite knowing why.</p>
+
+  <div class="line">
+    <span class="speaker">Selvi</span>
+    <span class="speech">We called it a prophecy fulfilled.</span>
+  </div>
+  <div class="line alamu-line">
+    <span class="speaker">Alamu</span>
+    <span class="speech">I call it common sense.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Kanni</span>
+    <span class="speech">We had everything already.</span>
+  </div>
+  <div class="line alamu-line">
+    <span class="speaker">Alamu</span>
+    <span class="speech">Yes.</span>
+  </div>
+  <div class="line">
+    <span class="speaker">Meera</span>
+    <span class="speech"><em>(quietly)</em> And we dug it all up.</span>
+  </div>
+  <div class="line alamu-line">
+    <span class="speaker">Alamu</span>
+    <span class="speech">Yes.</span>
+  </div>
+
+  <p class="stage-dir">A long silence. Wind. Somewhere, a single green thing sways. The stone tablet catches the last light.</p>
+
+  <hr class="end-rule">
+
+  <div class="outro-box">
+    <p class="outro-label">Outro — for the narrator, delivered to the audience</p>
+    <p class="outro-text">
+      And so the village was saved — by one woman with a bucket and no ambition.<br>
+      The rest were saved too, eventually. After they finished being ruins.
+    </p>
+    <p class="outro-text">
+      Scholars later debated the tablet at great length.<br>
+      Some said it was ancient wisdom. Some said it was a forgery.<br>
+      One man said he could sell certified copies for a reasonable sum.<br>
+      His name was Murugan. He had learned nothing.
+    </p>
+    <p class="outro-text">
+      The tablet itself was last seen being used as a doorstep.<br>
+      It held the door open very reliably.<br>
+      Some say it was the most useful the prophecy had ever been.
+    </p>
+    <p class="outro-text" style="font-size:13px;color:var(--color-text-secondary);">
+      — This concludes our performance.<br>
+      The management thanks you for attending and asks that you not dig up the courtyard on your way out.
+    </p>
+  </div>
+
+</div>
